@@ -1,6 +1,6 @@
-# justwild — security research
+# justwild
 
-Independent security researcher focused on bug bounty hunting and open-source security.
+Bug bounty hunter.
 
 ## Focus
 - Memory safety in C/C++ (fuzzing, sanitizers, undefined behavior)
